@@ -68,9 +68,9 @@ Unklarheiten oder Konflikte geben wird darum gebeten diese mitzuteilen.
    erstellen und darauf programmieren. Wäre evtl. besser wenn jemand weg fällt.
    Dann sind die Änderungen nicht unbedingt verloren. -> TODO: Klären.
 3. Alles was zum Projekt-Repository auf GitHub beigetragen wird, ist in
-   Englisch zu verfassen. Achtet also darauf, dass eure Commit Messages
-   korrektes Englisch sind. Es dürfte möglich sein, bei einen eigenen Fork
-   andere Sprachen zu verwenden. (TODO: Ist dafür eine Erklärung notwendig?)
+   Englisch zu verfassen. Ausnahme bildet dieses Dokument. Achtet also darauf,
+   dass eure Commit Messages korrektes Englisch sind. Es dürfte möglich sein, 
+   bei einen eigenen Fork andere Sprachen zu verwenden. (TODO: Rebase, etc. erklären?)
 4. Beachtet, die Lizenz von Git-Bug (GPLv3). Diese ist nicht immer mit anderer
    Software kompatibel. Solltet ihr also weitere Bibiliotheken nutzen wollen,
    müssen diese zur Lizenz passen.
