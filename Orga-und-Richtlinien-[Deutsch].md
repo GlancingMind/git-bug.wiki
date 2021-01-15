@@ -11,32 +11,32 @@ Unklarheiten oder Konflikte geben wird darum gebeten diese mitzuteilen.
 
 # Fragen an Team
 
-- Bevorzugte Sprache der Kommunikation.
-- Welches Betriebssystem nutzen Sie?
-- Welches Erfahrung haben Sie mit git?
+- Bevorzugte Sprache der Kommunikation? -> Deutsch
+- Welches Betriebssystem nutzen Sie? -> Linux, Windows
+- Wenn das Resultat dieses Projektes dem upstream Repository genügt.  Würden
+  die Änderungen evtl. dort einfließen. Einverstanden? (Könnte Email und Namen
+  von einem public machen. Daher, achte auf die in git/GitHub gewählten
+  informationen.) -> Einverstanden, auf Email wurde hingewiesen.
+- Soll ich das Signieren von Commits voraussetzen? -> Nein.
+- Wie sind eure GitHub usernames/accounts. -> Bekannt, bis auf 1 Mitglied.
+- Welches Erfahrung haben Sie mit git? 
 - - commit, push, pull, rebase, branch, evtl. stash sollte ihnen was sagen.
 - - Ist eine Einleitung notwendig?
 - Soll ich nochmal Git-Bug vorstellen in einer "Tele"-Konferenz?
 - - Das könnte dann die TermUI, als auch die WebUI oder generelle Fragen dazu
   beinhalten.
-- Wenn das Resultat dieses Projektes dem upstream Repository genügt.  Würden
-  die Änderungen evtl. dort einfließen. Einverstanden? (Könnte Email und Namen
-  von einem public machen. Daher, achte auf die in git/GitHub gewählten
-  informationen.)
-- Soll ich das Signieren von Commits vorraussetzen?
 - - Wenn ja, braucht ihr eine Anleitung? (Dann am besten über Tele-Konf.)
 - Wollen wir git-bug nutzen für die Bearbeitung von Issues oder GitHub-Issues?
 - Sollen Meetings und Telekonf. über Discord gehalten werden oder einer anderen
   Platform? Evtl. könnte bspw. BBB von der Fachschaft verwendet werden.
-- Wie sind eure GitHub usernames/accounts. TODO: für branch vs fork.
 
 # Generelle Information bzw. Voraussetzungen
 
 1. 1x die Woche sich online zum Austausch treffen. Der Austausch dürfte
    ca. 15 - 20 min. beanspruchen. Es wäre aber hilfreich 1h Zeit zu haben,
    falls Fragen bzw. Probleme geklärt werden sollen. Ich würde es begrüßen,
-   wenn dies über Micro gemacht wird. Da der Austausch dann schneller ist und
-   Probleme leichter erklärt werden können.
+   wenn dies über Micro (statt schriftlich) gemacht wird. Da der Austausch dann
+   schneller ist und Probleme leichter erklärt werden können.
 2. Wichtige Informationen sind über Discord oder dem TH-Mail-System
    mitzuteilen. Generell gilt, dass das TH-Mail-System der Ersatz für Discord
    ist. Ist also die Teilnahme an Discord technisch nicht möglich, ist der
@@ -62,15 +62,17 @@ Unklarheiten oder Konflikte geben wird darum gebeten diese mitzuteilen.
 # Contribution Regeln
 
 1. Das Hauptrepository, wo die Issues und auch später die Pull-Request eingehen
-   ist [hier](https://github.com/GlancingMind/git-bug) zu finden.
-2. Die bearbeitung der Aufgaben findet in jeweils als separaten Forks des in
-   Punkt 1. genannten Repositories statt. Andernfalls könnte jeder ein Branch
-   erstellen und darauf programmieren. Wäre evtl. besser wenn jemand weg fällt.
-   Dann sind die Änderungen nicht unbedingt verloren. -> TODO: Klären.
+   ist [hier](https://github.com/GlancingMind/git-bug) zu finden. Dies ist auch
+   das Repository welches von allen Teammitgliedern geclont werden soll, um
+   Konflikte mit dem upstream Repository zu vermeiden.
+2. Die bearbeitung der Aufgaben findet innerhalb des aus Punkt 1. genannten
+   Repositories statt. Dafür wird für jedes bearbeitetes Issue  ein Branch
+   erstellen und innerhalb diesen programmiert. Der Name des Branches sollte
+   mit der Issue ID beginnen.
 3. Alles was zum Projekt-Repository auf GitHub beigetragen wird, ist in
    Englisch zu verfassen. Ausnahme bildet dieses Dokument. Achtet also darauf,
    dass eure Commit Messages korrektes Englisch sind. Es dürfte möglich sein, 
-   bei einen eigenen Fork andere Sprachen zu verwenden. (TODO: Rebase, etc. erklären?)
+   bei einen eigenen Fork andere Sprachen zu verwenden.
 4. Beachtet, die Lizenz von Git-Bug (GPLv3). Diese ist nicht immer mit anderer
    Software kompatibel. Solltet ihr also weitere Bibiliotheken nutzen wollen,
    müssen diese zur Lizenz passen.
