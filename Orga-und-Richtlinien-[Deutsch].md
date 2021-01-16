@@ -32,11 +32,12 @@ Unklarheiten oder Konflikte geben wird darum gebeten diese mitzuteilen.
 
 # Generelle Information bzw. Voraussetzungen
 
-1. 1x die Woche sich online zum Austausch treffen. Der Austausch dürfte
-   ca. 15 - 20 min. beanspruchen. Es wäre aber hilfreich 1h Zeit zu haben,
-   falls Fragen bzw. Probleme geklärt werden sollen. Ich würde es begrüßen,
-   wenn dies über Micro (statt schriftlich) gemacht wird. Da der Austausch dann
-   schneller ist und Probleme leichter erklärt werden können.
+1. Es wird sich 1x die Woche (Donnerstags während den Blöcken von EWCSS) online
+   zum Austausch getroffen. Der Austausch dürfte ca. 15 - 20 min. beanspruchen.
+   Es wäre aber hilfreich 1h Zeit zu haben, falls Fragen bzw. Probleme geklärt
+   werden sollen. Ich würde es begrüßen, wenn dies über Micro (statt
+   schriftlich) gemacht wird. Da der Austausch dann schneller ist und Probleme
+   leichter erklärt werden können.
 2. Wichtige Informationen sind über Discord oder dem TH-Mail-System
    mitzuteilen. Generell gilt, dass das TH-Mail-System der Ersatz für Discord
    ist. Ist also die Teilnahme an Discord technisch nicht möglich, ist der
@@ -67,27 +68,30 @@ Unklarheiten oder Konflikte geben wird darum gebeten diese mitzuteilen.
    Konflikte mit dem upstream Repository zu vermeiden.
 2. Die bearbeitung der Aufgaben findet innerhalb des aus Punkt 1. genannten
    Repositories statt. Dafür wird für jedes bearbeitetes Issue  ein Branch
-   erstellen und innerhalb diesen programmiert. Der Name des Branches sollte
+   erstellen und innerhalb diesem programmiert. Der Name des Branches sollte
    mit der Issue ID beginnen.
-3. Alles was zum Projekt-Repository auf GitHub beigetragen wird, ist in
+3. Die Issues sind Kategorisiert nach "Must have" und "Nice to have". Es müssen
+   zuerst die "Must have" Issues bearbeitet werden. Diese sind auch zum
+   Bestehen des Moduls voraussetzung.
+4. Welche Issues zuerst bearbeitet werden ist jedem selbst überlassen. Sofern
+   Punkt 3. beachtet wird. Möchte man also eine bestimmte Aufgabe übernehmen,
+   trägt man sich beim entsprechenden Issue als Bearbeiter ein. Es ist auch
+   möglich gemeinsam an ein Issue zu arbeiten, dann muss sich ein
+   Verantwortlicher für dieses Issue finden und sich dafür eintragen.
+5. Alles was zum Projekt-Repository auf GitHub beigetragen wird, ist in
    Englisch zu verfassen. Ausnahme bildet dieses Dokument. Achtet also darauf,
    dass eure Commit Messages korrektes Englisch sind. Es dürfte möglich sein, 
    bei einen eigenen Fork andere Sprachen zu verwenden.
-4. Beachtet, die Lizenz von Git-Bug (GPLv3). Diese ist nicht immer mit anderer
+6. Beachtet, die Lizenz von Git-Bug (GPLv3). Diese ist nicht immer mit anderer
    Software kompatibel. Solltet ihr also weitere Bibiliotheken nutzen wollen,
    müssen diese zur Lizenz passen.
-5. Die Bearbeitung von Aufgaben ist jedem selbst überlassen. Möchte man also
-   eine bestimmte Aufgabe übernehmen, trägt man sich beim entsprechenden Issue
-   als Bearbeiter ein. Es ist möglich auch gemeinsam an ein Issue zu arbeiten,
-   dann muss sich ein Verantwortlicher für dieses Issue finden und sich dafür
-   eintragen.
-6. Es können im laufe der Zeit weitere Issues hinzukommen. Sollte es also
+7. Es können im laufe der Zeit weitere Issues hinzukommen. Sollte es also
    weitere Verbesserungsvorschläge geben, können diese Kurz auf Discord
    vorgestellt und dann evtl. zur Bearbeitung auf GitHub als Issue hinzugefügt
    werden. Es dürfen auch Issues auf dem upstream Repository bearbeitet werden.
    Dann müssen wir aber darauf achten, dass dies dokumentiert wird. Daher am
    besten auch ein weiteres Issue anlegen.
-7. Hat man sein Issue bearbeitet wird dies am besten in Discord bekannt gegeben
+8. Hat man sein Issue bearbeitet wird dies am besten in Discord bekannt gegeben
    und auf GitHub ein Pull Request eröffnet. Es ist auch möglich ein
    Pull-Request schon vorher zu öffnen. In diesem Fall sollte der Titel mit
    "WIP:" beginnen.
