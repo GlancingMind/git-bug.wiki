@@ -94,7 +94,8 @@ Unklarheiten oder Konflikte geben wird darum gebeten diese mitzuteilen.
 8. Hat man sein Issue bearbeitet wird dies am besten in Discord bekannt gegeben
    und auf GitHub ein Pull Request eröffnet. Es ist auch möglich ein
    Pull-Request schon vorher zu öffnen. In diesem Fall sollte der Titel mit
-   "WIP:" beginnen.
+   "WIP:" beginnen. ACHTUNG, als Ziel des Pull Requests ist [dieses Repository
+   GlancingMind/git-bug](https://github.com/GlancingMind/git-bug) auszuwählen!
 
 # Commit Stil
 
